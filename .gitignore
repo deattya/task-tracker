@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src-tauri/target/
+server/node_modules/
+server/sync.sqlite
+*.log
+.DS_Store
